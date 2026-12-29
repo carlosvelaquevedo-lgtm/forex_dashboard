@@ -40,8 +40,9 @@ both stop and target, the stop counts. It passes only if the average result is a
 of error, a coin flip rarely matches it, and swap fees at today's rates don't erase it.
 Testing many ideas on the same unseen years makes them seen, so do not keep re-running with new rules until one passes.
 
-The report committed here used public price files for four pairs (no NZDCAD), with estimated spreads. AUDCAD and
-CADCHF were calculated from their USD pairs. Your OANDA run replaces it.
+The report committed here used hourly bid files (HistData and Dukascopy, 2015 to Dec 16, 2026) for EURUSD, USDCAD
+and CADCHF, with estimated spreads and no swap fees. The rules lost money on the unseen years. Those files label summer
+hours one hour late; this was corrected before the run. An OANDA run replaces the report and adds AUDCAD and NZDCAD.
 
 ## Odds
 
